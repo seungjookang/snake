@@ -262,7 +262,7 @@
 
     function changeDirection(x,y){
       // 반대 방향으로는 못돌게 함
-      if((x === -dir.x && y === -dir.y) || (x===dir.x && y===dir.y)) return;
+      if (x === -dir.x && y === -dir.y) return;
       nextDir = {x,y};
     }
 
